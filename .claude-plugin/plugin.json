@@ -1,0 +1,23 @@
+{
+  "name": "odoo-strumenti",
+  "version": "1.0.0",
+  "description": "Strumenti Claude Code per sviluppare moduli Odoo 18: test mirati con controlli automatici sul codice, copia neutralizzata dei database, revisore delle modifiche e protezione dei test dall'indebolimento.",
+  "author": {
+    "name": "Youssef Aboeid"
+  },
+  "license": "MIT",
+  "keywords": [
+    "odoo",
+    "odoo-18",
+    "testing",
+    "postgresql",
+    "code-review",
+    "hooks"
+  ],
+  "network": {
+    "hosts": [
+      "pypi.org",
+      "files.pythonhosted.org"
+    ]
+  }
+}

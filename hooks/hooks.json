@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/guard_tests.py\"",
+            "timeout": 10,
+            "statusMessage": "Controllo che i test non vengano indeboliti..."
+          }
+        ]
+      }
+    ]
+  }
+}
